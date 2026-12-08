@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>大地絮语：环球自然奇观简笔画图卡</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;900&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet">
+<style>
+@property --c{syntax:'<color>';inherits:true;initial-value:#e0623a}
+:root{--bg:#0b0f14;--fg:#f3efe8;--mut:#a9b4bb;--c:#e0623a;transition:--c 1.2s ease;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#e9eff2;--fg:#0e1a22;--mut:#4a5b66}}
+:root[data-theme="dark"]{--bg:#0b0f14;--fg:#f3efe8;--mut:#a9b4bb}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.7 "Noto Sans SC",system-ui,sans-serif;overflow-x:hidden;min-height:100vh}
+.bgc{position:fixed;inset:0;z-index:-3;background:radial-gradient(120% 75% at 50% 0%,color-mix(in srgb,var(--c) 50%,var(--bg)),var(--bg) 72%)}
+.bk{position:fixed;z-index:-2;border-radius:50%;background:color-mix(in srgb,var(--c) 70%,#fff);opacity:.18;animation:fy linear infinite;pointer-events:none}
+@keyframes fy{from{transform:translateY(105vh)}to{transform:translateY(-20vh)}}
+.ghost{position:absolute;left:50%;top:50px;transform:translateX(-50%);font:900 min(30vw,260px)/1 "Noto Serif SC",serif;white-space:nowrap;color:transparent;-webkit-text-stroke:2px color-mix(in srgb,var(--c) 65%,#fff);opacity:.3;z-index:-1;pointer-events:none;animation:gh 1.3s cubic-bezier(.2,.8,.2,1)}
+@keyframes gh{from{opacity:0;transform:translateX(-35%) scale(1.2)}}
+header{display:flex;justify-content:space-between;align-items:center;padding:14px 18px}
+header b{font:900 20px "Noto Serif SC",serif;letter-spacing:.2em}
+.btn{border:1px solid color-mix(in srgb,var(--fg) 35%,transparent);background:transparent;color:var(--fg);border-radius:99px;padding:5px 14px;font:inherit;font-size:14px;cursor:pointer}
+.btn:focus-visible,input:focus-visible{outline:3px solid var(--c);outline-offset:2px}
+.scene{perspective:1300px;position:relative;height:calc(var(--w,280px)*1.6 + 70px);touch-action:pan-y;cursor:grab;user-select:none}
+.ring{position:absolute;left:50%;top:30px;width:var(--w);height:calc(var(--w)*1.6);margin-left:calc(var(--w)/-2);transform-style:preserve-3d;transition:transform 1.25s cubic-bezier(.22,.9,.25,1)}
+.card{position:absolute;inset:0}
+.in{position:absolute;inset:0;border-radius:14px;overflow:hidden;display:flex;flex-direction:column;background:hsl(var(--h),38%,94%);color:#1b2830;box-shadow:0 34px 60px -22px rgba(0,0,0,.65);filter:brightness(.4) saturate(.6);transition:filter .9s}
+.card.on .in{filter:none;box-shadow:0 40px 80px -20px color-mix(in srgb,var(--c) 65%,#000)}
+.in::after{content:"";position:absolute;top:-20%;bottom:-20%;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.7),transparent);transform:skewX(-18deg);opacity:0;pointer-events:none}
+.card.on .in::after{animation:sw 1.5s .6s ease}
+@keyframes sw{from{left:-60%;opacity:1}to{left:140%;opacity:1}}
+.pic{flex:0 0 36%;position:relative;overflow:hidden;border-bottom:2px dashed hsl(var(--h),30%,72%)}.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .8s}.pic img.ok{opacity:1}.cr{position:absolute;left:0;right:0;bottom:0;padding:12px 8px 3px;font-size:9px;line-height:1.3;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.7));opacity:0;transition:opacity .8s}.pic img.ok~.cr{opacity:1}.dr{width:100%;height:100%;color:hsl(var(--h),45%,20%);fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.dr *{stroke-dasharray:1}
+.dr .ac{fill:hsl(var(--h),85%,64%)}
+.dr .fd{opacity:.45}
+.card.on .dr *{animation:dw 1.6s ease both;animation-delay:var(--d,0s)}
+@keyframes dw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.tx{flex:1;padding:10px 14px 12px;overflow:hidden;font-size:12px;line-height:1.6}
+.tx h3{font:900 22px/1.2 "Noto Serif SC",serif;margin:0 0 6px}
+.tx h3 small{display:block;font:400 11px/1.4 "Noto Sans SC",sans-serif;color:hsl(var(--h),20%,32%)}
+.tx p{margin:0 0 5px}
+.tx b{color:hsl(var(--h),75%,30%);margin-right:4px}
+.tx .fx{display:flex;flex-wrap:wrap;gap:2px 10px;margin-top:4px;padding-top:5px;border-top:1px dashed hsl(var(--h),30%,70%);font-size:11px;font-weight:500}
+.ar{position:absolute;top:44%;z-index:6;width:40px;height:40px;padding:0;border-radius:50%;background:rgba(0,0,0,.4);color:#fff;border-color:transparent}
+.ar.l{left:6px}.ar.r{right:6px}
+.ctl{text-align:center;padding:4px 16px 0}
+.ctl input{width:min(300px,70%);vertical-align:middle;accent-color:var(--c)}
+.hint{text-align:center;color:var(--mut);font-size:13px;margin:6px 0 40px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="bgc"></div>
+<div class="ghost" id="ghost"></div>
+<header><b>大地絮语</b><button class="btn" id="auto" aria-pressed="true">自动旋转：开</button></header>
+<div class="scene" id="scene"><div class="ring" id="ring"></div><button class="btn ar l" id="pv" aria-label="上一处">‹</button><button class="btn ar r" id="nx" aria-label="下一处">›</button></div>
+<div class="ctl"><span id="cn"></span><input type="range" id="rg" min="0" value="0" aria-label="快速翻到某一处"></div>
+<p class="hint">左右拖动或滑动翻看，也可以拖动上面的滑块。<br>实景照片实时取自 Wikimedia Commons，作者与授权见各图左下角；联网失败时显示简笔画。</p>
+<div class="sr" id="live" aria-live="polite"></div>
+<script>
+const D=[
+{k:'uluru',n:'乌鲁鲁',en:'Uluru',loc:'澳大利亚，北领地',type:'岩石山岳',
+ myth:['蟒蛇与毒蛇之战','在原住民阿南古人的“创世时代”里，祖先精灵游走大地，塑造山川。传说蟒蛇女与毒蛇人在此展开恶战，岩壁上的凹痕、洞穴和裂缝，就是他们留下的伤痕与脚印。这些故事至今仍被口耳相传，也是人们规定行为与保护土地的准则。'],
+ geo:['一整块会“变色”的巨岩','乌鲁鲁是一座孤立的砂岩残丘，大部分埋在地下，露出的只是“冰山一角”。岩石中的铁质氧化后呈红色，日出日落时从橙红渐变到紫红。它是数亿年前沉积、后来被抬升并竖立的砂岩，风雨把周围较软的岩层剥蚀殆尽，才留下这座孤岛山。'],
+ facts:[['高度','约 348 米'],['周长','约 9.4 公里'],['岩性','长石砂岩'],['特别之处','2019 年起禁止攀爬']]},
+{k:'uyuni',n:'乌尤尼盐湖',en:'Salar de Uyuni',loc:'玻利维亚，波托西',type:'湖泊海岸',
+ myth:['图努帕女神的乳汁','安第斯传说中，山神图努帕的丈夫抛弃了她和孩子。女神悲痛得泪水与乳汁交融，流淌成一片洁白的盐海。至今当地人仍相信，湖边的火山就是她的化身，雨季的湖面是她映照天空的泪镜。'],
+ geo:['天空之镜','它是世界上最大的盐沼，由古老的咸水湖干涸而成，盐壳厚达数米。雨季时只有几厘米的薄水层覆盖在极其平坦的盐面上，高低差仅有几十厘米，于是形成无边无际的镜面。盐层下的卤水还富含锂，是电池产业备受关注的资源。'],
+ facts:[['面积','约 10,000 平方公里'],['海拔','约 3,656 米'],['最佳时间','雨季（1 至 3 月）'],['特色','天空之镜、锂资源']]},
+{k:'giants',n:'巨人堤道',en:"Giant's Causeway",loc:'英国，北爱尔兰',type:'湖泊海岸',
+ myth:['芬恩与苏格兰巨人','爱尔兰巨人芬恩·麦克库尔想与海对岸苏格兰的巨人班南多纳一决高下，便用石柱铺出一条跨海的堤道。传说后来芬恩靠妻子的妙计伪装成婴儿，吓退了对手。堤道从此一半留在爱尔兰，一半沉入大海，远处苏格兰的斯塔法岛上还能看到同样的石柱。'],
+ geo:['大自然的六边形','约 6000 万年前，岩浆喷发后遇冷收缩，产生规则的裂纹，形成约四万根紧密排列的玄武岩柱，多为六边形，也有四边、五边或更多边的。这种构造被称为“柱状节理”，是火山地貌中最整齐的杰作，1986 年被列入世界遗产。'],
+ facts:[['石柱数量','约 40,000 根'],['形成年代','约 6000 万年前'],['岩石','玄武岩'],['特色','柱状节理']]},
+{k:'fuji',n:'富士山',en:'Mount Fuji',loc:'日本，静冈与山梨',type:'岩石山岳',
+ myth:['辉夜姬的不死之药','《竹取物语》说，辉夜姬回到月宫前，留下一封信和一瓶不死药。天皇不愿独自长生，命人把它带到最靠近天空的山顶焚烧。从此山顶烟气不绝，人们称它“不死之山”，据说这也是富士之名的由来之一。山中还供奉着樱花女神木花咲耶姬。'],
+ geo:['近乎完美的圆锥','富士山是典型的成层火山，由多次喷发的熔岩与火山灰层层堆叠，形成优美的圆锥轮廓。它是活火山，最近一次喷发在 1707 年。山脚下的富士五湖、熔岩洞穴和青木原树海，都是熔岩流动与堵塞河谷后留下的痕迹。'],
+ facts:[['海拔','3,776 米'],['类型','成层火山'],['最近喷发','1707 年'],['遗产','2013 年列入世界遗产']]},
+{k:'aurora',n:'极光',en:'Aurora',loc:'冰岛、挪威、芬兰等北极圈周边',type:'天象',
+ myth:['狐火与女武神的盔甲','芬兰语把极光叫做“狐火”：传说一只狐狸在雪原上奔跑，尾巴扫起雪粒，溅出漫天火花。在北欧神话里，人们则相信那是女武神瓦尔基里护送英灵时，盔甲反射出的光。不同民族的人，都在这片光里读出了自己的故事。'],
+ geo:['来自太阳的光','极光并非地貌，却是大地与天空合写的景观。太阳风中的带电粒子沿地磁场涌向两极，撞击约 100 至 300 公里高空的氧原子和氮分子，激发出绿色、红色或紫色的光。冬季夜晚长而晴朗，加上太阳活动高峰年，是观赏的好时机。'],
+ facts:[['发生高度','约 100 至 300 公里'],['常见颜色','绿、红、紫'],['最佳季节','9 月至次年 3 月'],['成因','太阳风与大气碰撞']]},
+{k:'zhang',n:'张家界',en:'Zhangjiajie',loc:'中国，湖南武陵源',type:'岩石山岳',
+ myth:['张良归隐','相传汉初谋臣张良功成身退，辞去官职来到这片山水之间隐居修行，后人便以“张家界”称这里。林间云雾缭绕，石峰如柱，被后人形容为“仙人遗落的笔架”。电影《阿凡达》中悬浮山的灵感也与此相关，园内最著名的石柱因此改名“乾坤柱”。'],
+ geo:['三千座石峰','这里的石英砂岩厚而坚硬，数亿年前在浅海中沉积，后来地壳抬升，岩层被垂直节理切割。流水、风化和重力不断剥蚀，留下三千多座拔地而起的石柱和石峰。它们高低错落、顶部覆盖着茂密的树林，云海一来便像漂浮在空中。'],
+ facts:[['石峰数量','三千多座'],['岩性','石英砂岩'],['最高峰','约 1,000 米以上'],['遗产','1992 年列入世界遗产']]}
+];
+
+
+const HUE={uluru:15,uyuni:205,giants:175,fuji:345,aurora:155,zhang:140};
+const G={uluru:'乌鲁鲁',uyuni:'盐湖',giants:'堤道',fuji:'富士',aurora:'极光',zhang:'张家界'};
+D.forEach(d=>d.h=HUE[d.k]);
+const X=[
+['大峡谷','Grand Canyon','美国，亚利桑那','岩石山岳',0,20,'先民的出口','霍皮人相信祖先从地下世界经“锡帕普”爬出，来到今日世界，入口就在大峡谷深处。','河流切开的地质书','科罗拉多河千万年的下切，让层层岩壁露出，最底部的岩石有十多亿年历史。','长度','约446公里','最大深度','约1,800米'],
+['尼亚加拉瀑布','Niagara Falls','美国与加拿大边界','湖泊海岸',1,200,'雾中少女','传说塞尼卡族少女莱拉瓦拉驾独木舟坠入瀑布，被雷神救起，“雾中少女”之名由此流传。','三道瀑布','由马蹄瀑布、美国瀑布和新娘面纱瀑布组成，是冰河退去后水流切出的断崖。','马蹄瀑布落差','约50米','组成','三道瀑布'],
+['魔鬼塔','Devils Tower','美国，怀俄明','岩石山岳',0,30,'熊的爪痕','卡奥瓦人传说，七个女孩被大熊追赶，大石升起托起她们，塔身的纵纹是熊爪留下的，女孩们化作昴星团。','巨型柱状节理','火成岩侵入后冷却收缩，裂成一根根石柱，远看像一截巨大的树桩。','高出周围','约265米','类型','火成岩柱群'],
+['伊瓜苏瀑布','Iguazu Falls','阿根廷与巴西边界','湖泊海岸',1,140,'神怒劈河','传说蛇神要娶少女奈皮，她与爱人乘独木舟出逃，神明震怒劈开河道，留下了这片瀑布。','玄武岩台地','河水从玄武岩台地边缘跌落，分成约275道瀑布，最著名的是“魔鬼咽喉”。','瀑布数量','约275道','总宽','约2.7公里'],
+['半穹顶','Half Dome','美国，约塞米蒂','岩石山岳',0,40,'变成石头的夫妻','当地原住民传说，一对争吵不休的夫妻被变成石头，半穹顶是妻子的化身，岩壁上的黑色条纹是她的泪痕。','被冰川削去一半的穹丘','花岗岩被冰川打磨出陡峭的北壁，从山谷底仰望像一个被劈开的穹顶。','海拔','约2,694米','岩性','花岗岩'],
+['乞力马扎罗','Kilimanjaro','坦桑尼亚','岩石山岳',0,10,'神的居所','马赛人把西侧山顶称为“恩加杰·恩加伊”，意思是神的居所。','赤道上的雪山','它由三座火山锥组成，是非洲最高峰，赤道附近的冰川和积雪正在快速缩减。','海拔','5,895米','火山锥','三座'],
+['维多利亚瀑布','Victoria Falls','赞比亚与津巴布韦边界','湖泊海岸',1,170,'赞比西河神','通加人相信赞比西河里住着半鱼半蛇的河神尼亚米·尼亚米，掌管河水与鱼群。','玄武岩裂缝','赞比西河水沿玄武岩裂缝坠入窄谷，水雾能升得很高，当地人称它“轰鸣的烟雾”。','宽度','约1,700米','最大落差','约108米'],
+['桌山','Table Mountain','南非，开普敦','岩石山岳',0,210,'范汉克斯与魔鬼','传说海盗范汉克斯与魔鬼比赛抽烟，浓烟化为盖在山顶的白云，被称为“桌布”。','平顶砂岩山','山顶像被切平的桌面，东南风带来的湿润空气爬升遇冷凝结，形成流泻而下的云。','海拔','约1,086米','岩性','砂岩'],
+['理查特结构','Richat Structure','毛里塔尼亚，撒哈拉','沙漠冰原',2,25,'亚特兰蒂斯？','它像一个巨大的同心圆，一些人把它和传说中的亚特兰蒂斯联系起来，但这只是民间猜想。','被侵蚀的穹丘','隆起的岩层被风和水长期侵蚀成同心圆，宇航员常把它当作地标。','直径','约40公里','别名','撒哈拉之眼'],
+['老人岩','Old Man of Storr','英国，斯凯岛','岩石山岳',0,120,'巨人的拇指','传说一位巨人被埋在此地，这根岩峰就是他露出地面的拇指。','滑坡留下的石柱','玄武岩台地发生大规模滑坡，剩下这根孤立的岩柱，山脚下乱石成堆。','高度','约50米','岩性','玄武岩'],
+['雷尼斯黑沙滩','Reynisfjara','冰岛，维克','湖泊海岸',1,215,'变成石柱的巨魔','传说两个巨魔夜里在拖一艘船上岸，天亮时被阳光照到，变成了海里的石柱。','玄武岩柱与黑沙','熔岩入海后冷却成玄武岩柱，海浪又把火山岩磨成黑色的细沙。','沙色','黑色','石柱','玄武岩'],
+['黄金瀑布','Gullfoss','冰岛，金圈','湖泊海岸',1,195,'瀑布的守护者','相传农家女西格丽德为阻止瀑布被开发，威胁要跳进瀑布，后来被视为冰岛自然保护的象征。','两级落差','冰川融水汇成的河流先落一级，再折向峡谷深处落下，水雾弥漫。','落差','约32米','河流','胡维塔河'],
+['盖朗厄尔峡湾','Geirangerfjord','挪威','湖泊海岸',1,160,'七姐妹与求婚者','传说七姐妹瀑布对面的“求婚者”瀑布，是追求姐妹们却被拒绝的男子，他们隔着峡湾相望。','冰川雕出的峡湾','冰川在山谷里一路下切，海水涌入后形成两岸陡峭的狭长峡湾。','长度','约15公里','遗产','2005年列入世界遗产'],
+['多洛米蒂','Dolomites','意大利北部','岩石山岳',0,330,'玫瑰园的诅咒','传说矮人国王劳林的玫瑰园被诅咒，白天黑夜都不许人看到，却忘了黄昏，所以日出日落时山岩会泛起玫瑰色。','古海里的珊瑚礁','山峰由白云岩构成，来源于两三亿年前的海底礁石，后来被抬升。','遗产','2009年列入世界遗产','岩性','白云岩'],
+['棉花堡','Pamukkale','土耳其，代尼兹利','沙漠冰原',2,190,'巨人晒的棉花','当地有说法称，白色阶地是巨人晒出的棉花，所以土耳其语叫“棉花城堡”。','温泉造出的钙华阶地','富含碳酸钙的温泉水流出后，沉积成层层白色池阶，旁边是古城希拉波利斯遗址。','水温','约35℃','遗产','1988年列入世界遗产'],
+['卡帕多奇亚','Cappadocia','土耳其','岩石山岳',0,25,'仙女烟囱','当地人给尖顶岩柱起名“仙女烟囱”，民间相传里面住着精灵。','凝灰岩的蘑菇林','火山灰凝成较软的凝灰岩，上面盖着更硬的岩帽，风雨把下面的软岩削成了尖柱。','岩性','火山凝灰岩','人居','岩洞住所'],
+['珠穆朗玛峰','Mount Everest','中国与尼泊尔边界','岩石山岳',0,210,'大地之母','藏语里珠穆朗玛的意思常被解释为“大地之母”，藏族人视它为女神。','海底抬升成的山','山顶岩石含有海洋生物化石，说明它曾沉在古海里，印度板块的碰撞仍在抬高它。','海拔','8,848.86米','公布','2020年中尼联合公布'],
+['九寨沟','Jiuzhaigou','中国，四川','湖泊海岸',1,175,'达戈与色嫫','传说男山神达戈送给女神色嫫一面宝镜，她失手摔碎，碎片化成了一百零八个海子。','钙华堆出的彩色湖','水中的碳酸钙沉积成堤坝和滩，加上藻类和光线，让湖水呈现多种蓝绿。','遗产','1992年列入世界遗产','传说海子','一百零八个'],
+['黄山','Huangshan','中国，安徽','岩石山岳',0,150,'黄帝炼丹','传说轩辕黄帝曾在山中炼丹，唐代天宝年间，此山由“黟山”改名为“黄山”。','花岗岩峰林与云海','花岗岩沿节理被风化和流水雕刻成峰林，奇松与云海成为它的标志。','莲花峰','约1,864米','四绝','奇松怪石云海温泉'],
+['漓江','Li River','中国，广西桂林','湖泊海岸',1,140,'刘三姐的山歌','民间传说刘三姐以山歌对抗地主，歌声在山水间传唱，成为桂林最有名的文化符号。','喀斯特峰林','石灰岩被雨水和地下水长期溶蚀，留下拔地而起的孤峰和缓缓流过的江水。','地貌','喀斯特峰林','岩性','石灰岩'],
+['长白山天池','Heaven Lake','中国与朝鲜边界','湖泊海岸',1,200,'三仙女与朱果','满族传说，仙女佛库伦在湖边沐浴，吞下神鹊衔来的朱果，生下了清朝先祖布库里雍顺。','火山口里的湖','天池是火山喷发后塌陷的火山口积水而成，四周环绕着十六座山峰。','海拔','约2,189米','最大水深','约373米'],
+['青海湖','Qinghai Lake','中国，青海','湖泊海岸',1,195,'日月宝镜','传说文成公主入藏途中，唐太宗所赐的日月宝镜失手落地，化成了青海湖。','高原咸水湖','它是中国最大的内陆咸水湖，周围是祁连山等山脉，岸边油菜花开时一片金黄。','面积','约4,500平方公里','海拔','约3,200米'],
+['下龙湾','Ha Long Bay','越南，广宁','湖泊海岸',1,165,'龙母与龙子','传说天神派龙下凡抵御入侵，龙吐出的珠玉化成海上的岛屿，所以叫“下龙”。','沉入海里的喀斯特','石灰岩峰林被海水淹没，形成约1,600座岛屿，岛上有许多洞穴。','岛屿','约1,600座','遗产','1994年列入世界遗产'],
+['布罗莫火山','Mount Bromo','印度尼西亚，东爪哇','岩石山岳',0,15,'献给神的儿子','传说腾格尔族夫妇向神祈求子嗣，答应献出幼子，儿子跳入火山口，如今每年卡萨达节人们仍向火山口投放祭品。','沙海中的活火山','火山坐落在古老火山口形成的“沙海”里，山口常冒白烟。','海拔','约2,329米','祭典','卡萨达节'],
+['巧克力山','Chocolate Hills','菲律宾，薄荷岛','沙漠冰原',2,35,'巨人之战','传说两位巨人互相扔石块和沙土打了好几天，筋疲力尽后离开，留下了这些土丘。','石灰岩丘陵','一千多座圆锥形草丘由石灰岩风化形成，旱季草色变褐，所以像一粒粒巧克力。','数量','约1,200座','季节','旱季变褐'],
+['死海','Dead Sea','以色列与约旦边界','湖泊海岸',1,185,'所多玛与蛾摩拉','《圣经》里说所多玛等城因罪恶被毁，传说这些城市就在死海一带。','地表最低的咸湖','它位于地壳断裂形成的低地，水面比海平面低约430米，盐度极高，人躺在水上不会沉。','水面海拔','约-430米','盐度','约34%'],
+['鱼尾峰','Machapuchare','尼泊尔，安纳布尔纳','岩石山岳',0,200,'湿婆的居所','当地人认为这座山是湿婆神的居所，所以山顶不对攀登者开放。','鱼尾形的双峰','从某些角度看，山顶分成两道尖峰，像鱼尾，所以得名。','海拔','约6,993米','禁令','严禁登顶'],
+['纳木错','Namtso','中国，西藏','湖泊海岸',1,205,'念青唐古拉的妻子','藏族传说里，纳木错是念青唐古拉山神的妻子，转湖是重要的朝圣活动。','高原咸水湖','它是青藏高原上的大型咸水湖，“纳木错”在藏语里意为“天湖”。','海拔','约4,718米','面积','约1,900平方公里'],
+['玉龙雪山','Jade Dragon Snow Mountain','中国，云南丽江','岩石山岳',0,210,'纳西族的守护神','纳西族把玉龙雪山奉为保护神“三多”的化身，山脚下有祭山的传统。','低纬度的冰川','十三座雪峰排成一线，山上仍有海洋性冰川，是北半球纬度较低的冰川之一。','主峰海拔','约5,596米','雪峰','十三座'],
+['喀纳斯湖','Kanas Lake','中国，新疆','湖泊海岸',1,160,'湖怪的传说','当地图瓦人流传着湖里有大红鱼或“湖怪”的传说，吸引了很多人探访。','冰川湖','它由冰川挖出的盆地积水而成，湖水会随光线和季节变色。','最大水深','约188米','海拔','约1,370米'],
+['大堡礁','Great Barrier Reef','澳大利亚，昆士兰','湖泊海岸',1,185,'海上故乡','沿岸原住民把这片海称为“海洋故乡”，视为祖先留下的土地和海域，并传承着管理它的知识。','活的珊瑚礁系统','它由数以千计的珊瑚礁和小岛组成，是世界上最大的珊瑚礁系统，从太空也能看到。','长度','约2,300公里','礁体','约2,900个'],
+['米尔福德峡湾','Milford Sound','新西兰，峡湾国家公园','湖泊海岸',1,170,'神的凿子','毛利传说里，神明图特拉基瓦诺伊用凿子凿出了南岛西南的一道道峡湾。','冰川峡湾','冰川把山谷刻成U形，海水灌入，两岸岩壁陡然耸起，雨后到处是瀑布。','米特峰','约1,692米','特点','降雨极多'],
+['摩拉基巨石','Moeraki Boulders','新西兰，奥塔哥','湖泊海岸',1,30,'沉船的货物','毛利传说里，这些圆石是独木舟沉没后散落的食物篮和葫芦。','球状结核','泥岩中的矿物围绕某个核心逐渐沉积成圆球，最大的直径超过两米，海岸侵蚀后才露出来。','直径','最大超2米','形成','约6000万年前'],
+['汤加里罗','Tongariro','新西兰，北岛','岩石山岳',0,10,'献给山的火','毛利祭司恩加托罗伊兰伊在山上快冻死时，呼唤远方姐妹送来火种，火沿地下一路涌出，成为这一带的火山和温泉。','三座火山','这里有汤加里罗、鲁阿佩胡和瑙鲁霍伊三座火山，红色火山口和翡翠色湖泊很有名。','火山','三座活火山','遗产','自然与文化双遗产'],
+['魔鬼大理石','Karlu Karlu','澳大利亚，北领地','沙漠冰原',2,20,'彩虹蛇的蛋','沃穆伦人传说这些圆石是彩虹蛇留下的蛋，因此被视为圣地。','球形的花岗岩','花岗岩沿裂隙风化，棱角被磨掉，留下圆润的巨石，层层叠叠。','岩性','花岗岩','位置','荒漠中部'],
+['蓝山三姐妹','Three Sisters','澳大利亚，新南威尔士','岩石山岳',0,210,'变成石头的三姐妹','传说三位姑娘被父亲用魔法变成石头，保护她们躲开怪兽，后来父亲没能让她们恢复原形。','砂岩的残峰','蓝山的砂岩被风雨剥蚀成断崖，山谷里桉树的油雾在阳光下泛蓝。','岩性','砂岩','山色','蓝雾'],
+['基拉韦厄火山','Kilauea','美国，夏威夷','岩石山岳',0,10,'火山女神佩蕾','夏威夷人相信女神佩蕾住在山顶的火山口里，岩浆是她的怒与舞。','盾状火山','流动性强的玄武岩浆缓缓涌出，形成坡度平缓的盾状火山，它是世界上最活跃的火山之一。','海拔','约1,247米','类型','盾状火山'],
+['玛雅圣井','Cenote Ik Kil','墨西哥，尤卡坦','湖泊海岸',1,175,'通往冥界的入口','玛雅人相信天然灌水的深洞通向冥界，常在洞里举行祭祀。','塌陷的石灰岩洞','地下洞穴顶部坍塌后，露出里面的地下水，形成圆形深潭，半岛上这类洞穴为数众多。','成因','石灰岩塌陷','特色','圆形深潭'],
+['彩虹山','Vinicunca','秘鲁，库斯科','沙漠冰原',2,20,'山神阿普','安第斯人把高山看作有灵性的“阿普”，上山前要献上古柯叶祈求平安。','矿物染出的色带','不同矿物氧化后呈红、黄、绿等色，岩层又被抬升扭曲，才有这条彩色山脊。','海拔','约5,000米','成因','矿物氧化'],
+['的的喀喀湖','Lake Titicaca','秘鲁与玻利维亚边界','湖泊海岸',1,200,'太阳的诞生地','印加神话中，创世神维拉科查从湖里唤出太阳和月亮，印加始祖也由此出发。','高原大湖','它位于安第斯高原，是世界上海拔最高的大型可通航湖泊之一，湖面有芦苇编成的浮岛。','海拔','约3,812米','面积','约8,300平方公里'],
+['猴面包树大道','Avenue of the Baobabs','马达加斯加','沙漠冰原',2,30,'倒插的树','非洲流传的说法是，神明把猴面包树拔起来倒插在地上，所以它的枝条像树根。','会储水的巨树','猴面包树的粗树干能储存大量水分，帮它撑过漫长的旱季。','高度','可达约30米','特点','树干储水'],
+['莫赫悬崖','Cliffs of Moher','爱尔兰，克莱尔郡','湖泊海岸',1,140,'老妇岬的传说','传说巫婆米尔爱上了英雄，被冷落后纵身跳崖，那段岬角后来被叫做“老妇岬”。','砂岩与页岩悬崖','约三亿年前的沉积岩层被海浪侵蚀，形成壮观的海蚀崖。','最高处','约214米','长度','约8公里'],
+['贝加尔湖','Lake Baikal','俄罗斯，西伯利亚','湖泊海岸',1,200,'安加拉出走','传说贝加尔老人的女儿安加拉逃离父亲去找情人叶尼塞，父亲震怒，扔出巨石阻拦。','最深最古老的湖','它位于大陆裂谷中，最深处约1,640米，存在了约两千五百万年。','最大深度','约1,642米','年龄','约2,500万年'],
+['十六湖','Plitvice Lakes','克罗地亚','湖泊海岸',1,160,'黑女王的雨','传说久旱时，“黑女王”召唤雨水，才形成这一连串湖泊。','会生长的堤坝','水中的碳酸钙附着在苔藓上，一层层长成天然堤坝，把河水拦成阶梯状的湖。','湖泊','十六个主要湖泊','遗产','1979年列入世界遗产'],
+['汉拿山','Hallasan','韩国，济州岛','岩石山岳',0,120,'巨人女神薛文大婆婆','传说巨人女神用裙子兜土造山，土从破洞漏下，变成了济州岛上的小火山丘。','火山岛的最高峰','整座济州岛由火山喷发形成，山顶有火山口湖，岛上遍布熔岩洞。','海拔','约1,947米','遗产','2007年列入世界遗产'],
+['泰山','Mount Tai','中国，山东','岩石山岳',0,30,'盘古化山','传说盘古死后，头颅化为东岳泰山，所以古人尊它为五岳之首，帝王来此封禅。','古老的断块山','泰山由古老的变质岩构成，山体从平原上陡然升起，显得格外雄伟。','玉皇顶','约1,545米','遗产','1987年列入世界遗产'],
+['圣托里尼','Santorini','希腊，爱琴海','湖泊海岸',1,205,'沉没的亚特兰蒂斯？','约公元前1600年的大喷发摧毁了米诺斯文明的一部分，有人猜测这就是亚特兰蒂斯传说的灵感。','塌陷的火山口','这座岛是大规模火山喷发后留下的弯月形破火山口，白色房屋建在崖顶上。','大喷发','约公元前1600年','地貌','破火山口'],
+['尼斯湖','Loch Ness','英国，苏格兰','湖泊海岸',1,160,'尼斯湖水怪','传说六世纪时圣人哥伦巴曾遇见湖中怪兽，二十世纪的“水怪”照片又让传说传遍世界，但至今没有可靠证据。','冰川挖出的深湖','沿断层形成的狭长深湖，水里富含泥炭，呈现暗色。','最大深度','约230米','长度','约37公里'],
+['月亮山','Rwenzori','乌干达与刚果边界','岩石山岳',0,210,'尼罗河的源头','古希腊学者托勒密把尼罗河的源头写成“月亮山”，后人认为他指的可能就是鲁文佐里山。','赤道冰川山脉','这座山脉由抬升的断块形成，山顶长期云雾缭绕，有赤道冰川。','最高峰','玛格丽塔峰约5,109米','位置','赤道附近'],
+['天山天池','Heavenly Lake','中国，新疆','湖泊海岸',1,195,'瑶池','传说西王母在这里的瑶池宴请周穆王，所以后人也称天池为“瑶池”。','冰川堰塞湖','古冰川的冰碛物堵住了山谷，融水积成湖泊，雪峰倒映在湖面上。','海拔','约1,910米','最大水深','约105米']
+];
+
+X.forEach((x,i)=>D.push({k:'p'+i,a:x[4],h:x[5],n:x[0],en:x[1],loc:x[2],type:x[3],myth:[x[6],x[7]],geo:[x[8],x[9]],facts:[[x[10],x[11]],[x[12],x[13]]]}));
+let s,q;
+const r=()=>(s=(s*9301+49297)%233280)/233280;
+const P=(d,c)=>`<path d="${d}" pathLength="1" style="--d:${(q++*.12).toFixed(2)}s"${c?` class="${c}"`:''}/>`;
+const Cc=(x,y,u,c)=>P(`M${x-u} ${y}a${u} ${u} 0 1 0 ${2*u} 0a${u} ${u} 0 1 0 ${-2*u} 0`,c);
+const wv=(y,a)=>P(`M0 ${y}`+'q25-'+a+' 50 0'.repeat(1)+'t50 0'.repeat(7));
+function Gd(d,i){
+  s=i*7919+13;q=0;const k=d.k;
+  if(k==='fuji')return Cc(320,48,24,'ac')+P('M70 168L168 62Q200 46 232 62L330 168')+P('M150 82l16 12 16-10 18 14 16-12 16 10')+P('M20 176H380')+wv(190,6);
+  if(k==='uluru')return Cc(330,46,22,'ac')+P('M40 170Q56 96 128 90L272 90Q344 98 362 170')+P('M120 170Q130 125 160 118M240 120l12 22 8 28M190 92l-4 30')+P('M10 170H390')+P('M30 184h60M150 186h90M290 184h70');
+  if(k==='uyuni')return P('M10 104H390')+P('M30 104l50-34 36 22 46-34 50 46M250 104l40-26 40 26 40-16')+P('M30 104l50 34 36-22 46 34 50-46M250 104l40 26 40-26 40 16','fd')+Cc(340,36,16,'ac')+P('M60 36q20-14 40 0q20-12 40 0')+P('M30 176l60-18 50 14 60-16 70 16 70-12');
+  if(k==='giants'){let o=Cc(340,34,18,'ac');for(let j=0;j<9;j++){const x=24+j*38,y=96+((j*37)%5)*12;o+=P(`M${x} 182V${y}L${x+19} ${y-9}L${x+38} ${y}V182`)+P(`M${x} ${y}L${x+19} ${y+9}L${x+38} ${y}`)}return o}
+  if(k==='aurora'){let o='';for(let j=0;j<8;j++){const x=20+j*48,y=14+(j*29)%34;o+=P(`M${x} ${y}h8M${x+4} ${y-4}v8`)}o+=P('M10 120Q100 10 200 86T392 56')+P('M10 142Q110 46 210 108T392 88');for(let j=0;j<7;j++){const x=50+j*50;o+=P(`M${x} ${96-(j%3)*14}v${30+(j%2)*10}`,'fd')}return o+P('M0 170Q100 150 200 168T400 160')+P('M50 168l12-34 12 34zM84 170l9-26 9 26z')}
+  if(k==='zhang'){let o='';[[34,40,70],[100,52,40],[190,46,62],[262,56,30],[340,40,66]].forEach(([x,w,t])=>{o+=P(`M${x} 182V${t+12}Q${x} ${t} ${x+w/2} ${t}Q${x+w} ${t} ${x+w} ${t+12}V182`)+Cc(x+w/2,t-7,7)});return o+P('M10 150h80M250 134h120M120 168h100','fd')}
+  let o='';const a=d.a;
+  if(a===0){o+=Cc(60+r()*280,40,18,'ac');for(let L=0;L<2;L++){let e=`M0 ${180-L*6}`;for(let j=0;j<=8;j++)e+=`L${j*50} ${(180-L*6)-(j%2?r()*(80-L*20)+20:r()*20)}`;o+=P(e+'L400 180')}o+=P('M0 188H400')}
+  else if(a===1){o+=Cc(60+r()*280,38,18,'ac');let e='M0 118';for(let j=1;j<=8;j++)e+=`L${j*50} ${j%2?70+r()*30:116}`;o+=P(e)+wv(136,7)+wv(158,7)+wv(180,7);const b=50+r()*240;o+=P(`M${b} 150h30l-6 8h-18zM${b+15} 150V124l12 22z`)}
+  else{o+=Cc(60+r()*280,48,26,'ac')+P(`M0 150Q100 ${96+r()*30} 200 150T400 ${138+r()*20}`)+P(`M0 178Q120 ${130+r()*20} 240 178T400 170`)+P('M10 188H390')}
+  const bx=30+r()*260;return o+P(`M${bx} 22q6-6 12 0q6-6 12 0M${bx+30} 34q5-5 10 0q5-5 10 0`)
+}
+const N=D.length,ang=360/N,$=id=>document.getElementById(id);
+let cur=0,rot=0,R=300,auto=true,timer;
+const ring=$('ring');
+ring.innerHTML=D.map((d,i)=>`<div class="card"><div class="in" style="--h:${d.h}"><div class="pic"><svg class="dr" viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${d.n}简笔画">${Gd(d,i)}</svg><img alt="${d.n}实景照片" referrerpolicy="no-referrer"><span class="cr"></span></div><div class="tx"><h3>${d.n}<small>${d.en}，${d.loc}</small></h3><p><b>神话</b>${d.myth[0]}：${d.myth[1]}</p><p><b>地貌</b>${d.geo[0]}：${d.geo[1]}</p><div class="fx">${d.facts.map(f=>`<span>${f[0]} ${f[1]}</span>`).join('')}</div></div></div></div>`).join('');
+const cards=[...ring.children];
+const QE={'Heaven Lake':'Heaven Lake Changbai Mountain','Heavenly Lake':'Heavenly Lake Tianshan Xinjiang','Aurora':'Aurora borealis polar lights','Zhangjiajie':'Zhangjiajie National Forest Park','Li River':'Li River Guilin','Three Sisters':'Three Sisters (Australia)','Karlu Karlu':'Devils Marbles Karlu Karlu','Rwenzori':'Rwenzori Mountains','Cenote Ik Kil':'Cenote Ik Kil'};
+const done=new Set();
+const J=async u=>(await fetch(u)).json();
+const okL=l=>/^(CC|Public domain|PD|GFDL)/i.test(l||'');
+const cl=m=>((m.Artist||{}).value||'').replace(/<[^>]*>/g,'').trim().slice(0,40);
+async function viaWiki(q){
+  const a=await J('https://en.wikipedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrlimit=1&prop=pageimages&piprop=thumbnail|name&pithumbsize=900&gsrsearch='+encodeURIComponent(q));
+  const pg=Object.values(a.query.pages)[0];
+  if(!pg.thumbnail||!pg.pageimage)return null;
+  const b=await J('https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&prop=imageinfo&iiprop=extmetadata&titles='+encodeURIComponent('File:'+pg.pageimage));
+  const ii=Object.values(b.query.pages)[0].imageinfo;
+  if(!ii)return null;
+  const m=ii[0].extmetadata,l=(m.LicenseShortName||{}).value;
+  return okL(l)?{src:pg.thumbnail.source,art:cl(m),lic:l}:null;
+}
+async function viaCommons(q){
+  const a=await J('https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url|mime|size|extmetadata&iiurlwidth=900&gsrsearch='+encodeURIComponent(q+' filetype:bitmap'));
+  const ps=Object.values(a.query.pages).sort((x,y)=>x.index-y.index);
+  for(const p of ps){
+    const ii=(p.imageinfo||[])[0];
+    if(!ii||ii.mime!=='image/jpeg'||ii.width<1200||ii.width<ii.height*1.2)continue;
+    const m=ii.extmetadata||{},l=(m.LicenseShortName||{}).value;
+    if(okL(l))return{src:ii.thumburl||ii.url,art:cl(m),lic:l};
+  }
+  return null;
+}
+const PRE={'Salar de Uyuni':['Salar de Uyuni, Bolivia, 2016-02-04, DD 10-12 HDR.JPG','Watching Sunset Salar de Uyuni Bolivia Luca Galuzzi 2006.jpg']};
+async function viaFile(f){
+  const b=await J('https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=900&titles='+encodeURIComponent('File:'+f));
+  const ii=(Object.values(b.query.pages)[0].imageinfo||[])[0];
+  if(!ii)return null;
+  const m=ii.extmetadata||{},l=(m.LicenseShortName||{}).value;
+  return okL(l)?{src:ii.thumburl||ii.url,art:cl(m),lic:l}:null;
+}
+async function load(i){
+  if(done.has(i))return;done.add(i);
+  const d=D[i],c=cards[i],im=c.querySelector('.pic img'),cr=c.querySelector('.cr'),q=QE[d.en]||d.en;
+  let r=null;
+  if(PRE[d.en])for(const f of PRE[d.en]){try{r=await viaFile(f)}catch(e){}if(r)break}
+  if(!r)try{r=await viaWiki(q)}catch(e){}
+  if(!r)try{r=await viaCommons(q)}catch(e){}
+  if(!r)return;
+  im.onload=()=>{im.classList.add('ok');cr.textContent=(r.art||'未署名')+' / Wikimedia Commons / '+r.lic};
+  im.src=r.src;
+}
+cards.forEach((c,i)=>c.onclick=()=>{if(i!==cur){go(i);restart()}});
+$('rg').max=N-1;$('rg').oninput=e=>{go(+e.target.value);restart()};
+function layout(){
+  const w=Math.min(innerWidth>=820?320:300,innerWidth*.78);
+  document.documentElement.style.setProperty('--w',w+'px');
+  R=w/2/Math.tan(Math.PI/N)*1.18;
+  cards.forEach((c,i)=>c.style.transform=`rotateY(${i*ang}deg) translateZ(${R}px)`);
+  apply();
+}
+function apply(){
+  ring.style.transform=`translateZ(${-R}px) rotateY(${-rot}deg)`;
+  cards.forEach((c,i)=>{c.classList.toggle('on',i===cur);let d=((i-cur)%N+N)%N;if(d>N/2)d-=N;c.style.display=Math.abs(d)>4?'none':''});
+  $('rg').value=cur;for(let k=-2;k<=2;k++)load((cur+k+N)%N);$('cn').textContent=(cur+1)+' / '+N+'\u3000';
+}
+function theme(){
+  const d=D[cur];
+  document.documentElement.style.setProperty('--c',`hsl(${d.h},70%,50%)`);
+  const g=$('ghost');g.textContent=G[d.k]||d.n.slice(0,3);g.style.animation='none';void g.offsetWidth;g.style.animation='';
+  $('live').textContent=d.n;
+}
+function go(to){
+  let d=((to-cur)%N+N)%N;if(d>N/2)d-=N;
+  rot+=d*ang;cur=to;apply();theme();
+  try{history.replaceState(null,'','#'+D[cur].k)}catch(e){}
+}
+const step=n=>go((cur+n+N)%N);
+function restart(){clearInterval(timer);if(auto)timer=setInterval(()=>step(1),6000)}
+$('auto').onclick=()=>{auto=!auto;$('auto').setAttribute('aria-pressed',auto);$('auto').textContent='自动旋转：'+(auto?'开':'关');restart()};
+$('pv').onclick=()=>{step(-1);restart()};$('nx').onclick=()=>{step(1);restart()};
+let x0=null;const sc=$('scene');
+sc.addEventListener('pointerdown',e=>{x0=e.clientX});
+sc.addEventListener('pointerup',e=>{if(x0===null)return;const dx=e.clientX-x0;x0=null;if(Math.abs(dx)>40){step(dx<0?1:-1);restart()}});
+sc.addEventListener('pointermove',e=>{const c=cards[cur].querySelector('.in'),b=sc.getBoundingClientRect();c.style.transform=`rotateY(${((e.clientX-b.left)/b.width-.5)*10}deg)`});
+document.addEventListener('keydown',e=>{if(e.target.id==='rg')return;if(e.key==='ArrowRight'){step(1);restart()}if(e.key==='ArrowLeft'){step(-1);restart()}});
+addEventListener('resize',layout);
+addEventListener('hashchange',()=>{const i=D.findIndex(d=>d.k===location.hash.slice(1));if(i>=0&&i!==cur)go(i)});
+for(let i=0;i<14;i++){const b=document.createElement('i');b.className='bk';const z=4+(i*7)%16;b.style.cssText=`left:${(i*71)%100}vw;width:${z}px;height:${z}px;animation-duration:${14+(i*5)%16}s;animation-delay:${-i*2}s`;document.body.appendChild(b)}
+const h=D.findIndex(d=>d.k===location.hash.slice(1));
+if(h>=0){cur=h;rot=h*ang}
+layout();theme();restart();
+</script>
+</body>
+</html>
